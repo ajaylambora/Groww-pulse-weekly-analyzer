@@ -1,26 +1,26 @@
 # Groww - Weekly Review Pulse
-**2026-12-14 to 2026-12-20** | 558 reviews | avg 4.26★ | 15% rated 1-2★
+**2026-12-21 to 2026-12-27** | 515 reviews | avg 4.07★ | 20% rated 1-2★
 
-558 reviews, avg 4.26★. Sharpest pain is charges, statements & support at 64% negative.
+515 reviews, avg 4.07★. Sharpest pain is app performance & ux at 80% negative.
 
 ## Top themes
-1. **Orders & Investing** - 81/135 themed · 21% at 1-2★ · +2.8pp vs prior weeks
-2. **Charges, Statements & Support** - 25/135 themed · 64% at 1-2★
-3. **App Performance & UX** - 13/135 themed · 46% at 1-2★ · -3.0pp vs prior weeks
+1. **Orders & Investing** - 72/128 themed · 47% at 1-2★
+2. **Charges, Statements & Support** - 22/128 themed · 64% at 1-2★ · -1.2pp vs prior weeks
+3. **App Performance & UX** - 20/128 themed · 80% at 1-2★ · +3.1pp vs prior weeks
 
 ## What users said
-> “nifty me options trading me entry lete time Stop loss Lagane ki arrange Karo settings me nahi…”
-> *3★ - Play Store - Orders & Investing*
+> “worst app for trading as many times screen got stuck and volume column is also not given in…”
+> *1★ - Play Store - Orders & Investing*
 
-> “Too many bugs and unresolved issues across the app. When I raise a support ticket, it gets…”
-> *1★ - App Store - Charges, Statements & Support*
+> “very unsafe plateform maximum brust customer support, koi reply nahi , agar koi cyber crime ho…”
+> *1★ - Play Store - Charges, Statements & Support*
 
-> “The new update is really bad. Every time you open the chart then a scalper option appears…”
-> *5★ - Play Store - App Performance & UX*
+> “Minus stats. you don't give any notice for updates. suddenly the app crashes. then we check…”
+> *1★ - Play Store - App Performance & UX*
 
 ## Three things to do
 1. **Ship the chart and position gaps users keep naming** - Triage repeated asks on timeframes, squared-off positions and P&L views into one release.
 2. **Put a charges breakdown next to every debit** - Itemise brokerage, DP and statutory fees inline so hidden-charge claims have an answer.
-3. **Cut the interruption load on the home screen** - Reduce promo surfaces users describe as ads and measure session drop-off.
+3. **Gate the next release on a crash-rate budget** - Most complaints follow an update; hold rollout if crash or ANR rate regresses.
 
-<sub>Public App Store + Play Store reviews, 2026-09-28 to 2026-12-20. No personal data. Writer: rules.</sub>
+<sub>Public App Store + Play Store reviews, 2026-10-05 to 2026-12-27. No personal data. Writer: rules.</sub>
